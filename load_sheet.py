@@ -46,7 +46,7 @@ class char_sheet(CTk.CTkToplevel):
         super().__init__()
 
         self.title(character["char_name"])
-        self.geometry("500x100")
+        self.geometry("500x100+100+100")
         self.attributes("-topmost", True)
 
         self.player_name = character["player_name"]

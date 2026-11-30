@@ -26,7 +26,7 @@ class first_window(CTk.CTk):
         super().__init__()
 
         self.title("D&D CSM")
-        self.geometry("200x400")
+        self.geometry("200x400+100+100")
 
         self.buttons_frame = new_load(self)
         self.buttons_frame.pack(side = "bottom")
