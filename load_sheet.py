@@ -34,15 +34,14 @@ class class_frame(CTk.CTkFrame):
     def __init__(self, master, char_class, char_subclass, species, class_level, background, char_name, play_name):
         super().__init__(master)
 
-        self.play_name_label = CTk.CTkLabel(self, text = "Player: ")
-        self.play_name_label.grid(row = 0, column = 0, padx = (10, 0), sticky = "e")
-        self.play_name = CTk.CTkLabel(self, text = play_name)
-        self.play_name.grid(row = 0, column = 1, padx = (0, 10), sticky = "w")
-        self.char_name_label = CTk.CTkLabel(self, text = "Character: ")
-        self.char_name_label.grid(row = 0, column = 2, padx = (10, 0), sticky = "e")
-        self.char_name = CTk.CTkLabel(self, text = char_name)
-        self.char_name.grid(row = 0, column = 3, padx = (0, 10), sticky = "w")
-
+        self.char_name_label = CTk.CTkLabel(self, text = f"Character: {char_name}")
+        self.char_name_label.grid(row = 0, column = 0, padx = (10, 0), sticky = "w")
+        self.play_name_label = CTk.CTkLabel(self, text = f"Player: {play_name}")
+        self.play_name_label.grid(row = 0, column = 2, padx = (10, 0), sticky = "w")
+        self.class_placeholder = CTk.CTkLabel(self, text = "If you can see this, more work needs done.")
+        self.class_placeholder.grid(row = 1, column = 0, padx = (10, 10), sticky = "w")
+        self.species = CTk.CTkLabel(self, text = f"{species} - {background}")
+        self.species.grid(row = 2, column = 0, padx = (10, 10), sticky = "w")
 
 class system_frame(CTk.CTkFrame):
     def __init__(self, master):
