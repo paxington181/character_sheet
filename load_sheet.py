@@ -34,6 +34,16 @@ class class_frame(CTk.CTkFrame):
     def __init__(self, master, char_class, char_subclass, species, class_level, background, char_name, play_name):
         super().__init__(master)
 
+        self.play_name_label = CTk.CTkLabel(self, text = "Player: ")
+        self.play_name_label.grid(row = 0, column = 0, padx = (10, 0), sticky = "e")
+        self.play_name = CTk.CTkLabel(self, text = play_name)
+        self.play_name.grid(row = 0, column = 1, padx = (0, 10), sticky = "w")
+        self.char_name_label = CTk.CTkLabel(self, text = "Character: ")
+        self.char_name_label.grid(row = 0, column = 2, padx = (10, 0), sticky = "e")
+        self.char_name = CTk.CTkLabel(self, text = char_name)
+        self.char_name.grid(row = 0, column = 3, padx = (0, 10), sticky = "w")
+
+
 class system_frame(CTk.CTkFrame):
     def __init__(self, master):
         super().__init__(master)
@@ -74,7 +84,8 @@ class char_sheet(CTk.CTkToplevel):
         self.equipment = []
         self.heroic_insp = True
 
-        
+        self.class_frame = class_frame(self, self.char_class, self.char_subclass, self.species, self.class_level, self.background, self.char_name, self.player_name)
+        self.class_frame.pack(side = "top")
 
 
     def process_class(self, char_classes):
