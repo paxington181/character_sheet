@@ -28,7 +28,42 @@ class feats_frame(CTk.CTkFrame):
 
 class stat_frame(CTk.CTkFrame):
     def __init__(self, master, char_stats, save_proficencies, skills):
-        super().__init__(master)        
+        super().__init__(master)
+
+        self.str_label
+        self.str_save_label
+        self.athletics_label
+
+        self.dex_label
+        self.dex_save_label
+        self.acrobatics_label
+        self.sleightoh_label
+        self.stealth_label
+
+        self.con_label
+        self.con_save_label
+
+        self.int_label
+        self.int_save_label
+        self.arcana_label
+        self.history_label
+        self.investigation_label
+        self.nature_label
+        self.religion_label
+
+        self.wis_label
+        self.wis_save_label
+        self.animalh_label
+        self.medicine_label
+        self.perception_label
+        self.survival_label
+
+        self.cha_label
+        self.cha_save_label
+        self.deception_label
+        self.intimidation_label
+        self.performance_label
+        self.persuasion_label
 
 class class_frame(CTk.CTkFrame):
     def __init__(self, master, char_class, char_subclass, species, class_level, background, char_name, play_name):
