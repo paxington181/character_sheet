@@ -30,62 +30,62 @@ class stat_frame(CTk.CTkFrame):
     def __init__(self, master, char_stats, save_proficencies, skills):
         super().__init__(master)
 
-        self.str_label(self, text = "Str")
+        self.str_label(self, text = "Str: ")
         self.str_save_label(self, text = "Str Save")
         self.str_save_prof(self, text = "Placeholder text, replace with image")
         self.athletics_label(self, text = "Athletics: ")
         self.athletics_save_prof(self, text = "Placeholder text, replace with image")
 
-        self.dex_label
-        self.dex_save_label
+        self.dex_label(self, text = "Dex: ")
+        self.dex_save_label(self, text = "Dex Save")
         self.dex_save_prof(self, text = "Placeholder text, replace with image")
-        self.acrobatics_label
+        self.acrobatics_label(self, text = "Acrobatics ")
         self.acrobatics_prof(self, text = "Placeholder text, replace with image")
-        self.sleightoh_label
+        self.sleightoh_label(self, text = "Sleight of Hand ")
         self.sleightoh_prof(self, text = "Placeholder text, replace with image")
-        self.stealth_label
+        self.stealth_label(self, text = "Stealth ")
         self.stealth_prof(self, text = "Placeholder text, replace with image")
 
-        self.con_label
-        self.con_save_label
+        self.con_label(self, text = "Con: ")
+        self.con_save_label(self, text = "Con Save")
         self.con_save_prof(self, text = "Placeholder text, replace with image")
 
-        self.int_label
-        self.int_save_label
+        self.int_label(self, text = "Int: ")
+        self.int_save_label(self, text = "Int Save")
         self.int_save_prof(self, text = "Placeholder text, replace with image")
-        self.arcana_label
+        self.arcana_label(self, text = "Arcana ")
         self.arcana_prof(self, text = "Placeholder text, replace with image")
-        self.history_label
+        self.history_label(self, text = "History ")
         self.history_prof(self, text = "Placeholder text, replace with image")
-        self.investigation_label
+        self.investigation_label(self, text = "Investigation")
         self.investigation_prof(self, text = "Placeholder text, replace with image")
-        self.nature_label
+        self.nature_label(self, text = "Nature")
         self.nature_prof(self, text = "Placeholder text, replace with image")
-        self.religion_label
+        self.religion_label(self, text = "Religion")
         self.religion_prof(self, text = "Placeholder text, replace with image")
 
-        self.wis_label
-        self.wis_save_label
+        self.wis_label(self, text = "Wis: ")
+        self.wis_save_label(self, text = "Wis Save")
         self.wis_save_prof(self, text = "Placeholder text, replace with image")
-        self.animalh_label
+        self.animalh_label(self, text = "Animal Handling ")
         self.animalh_prof(self, text = "Placeholder text, replace with image")
-        self.medicine_label
+        self.medicine_label(self, text = "Medicine")
         self.medicine_prof(self, text = "Placeholder text, replace with image")
-        self.perception_label
+        self.perception_label(self, text = "Perception")
         self.perception_prof(self, text = "Placeholder text, replace with image")
-        self.survival_label
+        self.survival_label(self, text = "Survival")
         self.survival_prof(self, text = "Placeholder text, replace with image")
 
-        self.cha_label
-        self.cha_save_label
+        self.cha_label(self, text = "Cha: ")
+        self.cha_save_label(self, text = "Cha Save")
         self.cha_save_prof(self, text = "Placeholder text, replace with image")
-        self.deception_label
+        self.deception_label(self, text = "Deception ")
         self.deception_prof(self, text = "Placeholder text, replace with image")
-        self.intimidation_label
+        self.intimidation_label(self, text = "Intimidation")
         self.intimidation_prof(self, text = "Placeholder text, replace with image")
-        self.performance_label
+        self.performance_label(self, text = "Performance ")
         self.performance_prof(self, text = "Placeholder text, replace with image")
-        self.persuasion_label
+        self.persuasion_label(self, text = "Persuasion ")
         self.persuasion_prof(self, text = "Placeholder text, replace with image")
 
 class class_frame(CTk.CTkFrame):
