@@ -31,6 +31,7 @@ class stat_frame(CTk.CTkFrame):
         super().__init__(master)
 
         self.str_label(self, text = "Str: ")
+        self.str_label.grid(row = 0, column = 0, sticky = "e")
         self.str_save_label(self, text = "Str Save")
         self.str_save_prof(self, text = "Placeholder text, replace with image")
         self.athletics_label(self, text = "Athletics: ")
